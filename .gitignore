@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+env/          # 虚拟环境目录（可选）
+.venv/
+dist/         # 打包输出目录（可选）
+build/        # 构建目录（可选）
+*.egg-info/   # 鸡蛋信息文件（可选）
+.DS_Store     # macOS 元数据（可选）
+.idea/        # PyCharm/IDEA 配置（可选）
+.vscode/      # VS Code 配置（可选）
